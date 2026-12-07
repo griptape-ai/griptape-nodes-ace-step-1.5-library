@@ -161,7 +161,7 @@ Models are downloaded automatically on first use and cached for subsequent runs.
 
 - [ACE-Step 1.5 GitHub](https://github.com/ace-step/ACE-Step-1.5)
 - [Griptape Nodes Documentation](https://docs.griptapenodes.com/)
-- [Griptape Discord](https://discord.gg/griptape)
+- [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 
 ## License
 
